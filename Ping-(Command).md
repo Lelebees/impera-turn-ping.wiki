@@ -1,0 +1,1 @@
+The `/ping` command is currently only available in the test server, and only when running the bot in development mode. It calculates how long it took the network to send the interaction to the bot and replies with the latency in miliseconds
