@@ -1,5 +1,5 @@
 # User-only commands
-- /settings 
+- [/settings](./Settings) 
 
 # User and Server commands
 - /track
