@@ -1,4 +1,6 @@
-Command you can use to open your settings menu. It will only be visible to you and delete itself after you close the discord app (ephemeral).
+Command you can invoke to request your settings menu. The message with the modal will only be visible to you and delete itself after you close the Discord app. The modal is interactive, which means you can both read and change your settings.
+
+Attempts to change settings with a modal that was sent before running the command another time may fail.
 
 # Settings you can change
 - Notification settings
