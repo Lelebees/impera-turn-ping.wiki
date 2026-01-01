@@ -21,3 +21,12 @@ The bot will attempt to notify you in a server that you are a member of and the 
 
 ### DMs and Servers / Guilds
 The bot will send a notification both in DMs and in any server you are a member of that is tracking the aforementioned game.
+
+## Linked Impera Account
+If you have never used the bot before, running /settings will register your account with the bot. From the settings modal you can link your Discord account with your Impera account, or, if you already have an account linked, you can unlink your accounts.
+
+### Linking your account
+When you press the Link button, you'll receive a message with instructions on how to link your Impera account to your Discord account. After following the instructions, please allow up to 5 minutes for the link to be verified.
+
+### Unlinking your account
+If you are already linked to an Impera account, the settings modal will present an unlink button instead of the link button. Pressing it will unlink your accounts. (Your linking secret will be reset). All data regarding your Impera Account will be deleted from the bot, however log files (containing e.g. your Impera account id or username) may remain.
