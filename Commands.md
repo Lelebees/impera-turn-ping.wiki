@@ -7,4 +7,4 @@
 
 # Server-only commands
 - /guildsettings
-- /ping (only available in select guilds)
+- [/ping](./Ping-(Command)) (only available in select guilds)
